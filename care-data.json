@@ -1,0 +1,24 @@
+{
+  "version": "2026.11.30",
+  "equipment": [
+    {"id":"1","name":"纸巾","category":"日常用品","unit":"包","qty":2,"full":8,"low":2},
+    {"id":"2","name":"水杯","category":"随身装备","unit":"个","qty":1,"full":1,"low":0},
+    {"id":"3","name":"润喉糖","category":"日常用品","unit":"盒","qty":1,"full":4,"low":1},
+    {"id":"4","name":"护手霜","category":"护肤保养","unit":"支","qty":1,"full":3,"low":1},
+    {"id":"5","name":"洁面乳","category":"清洁护理","unit":"支","qty":0.6,"full":2,"low":0.4},
+    {"id":"6","name":"卸妆油","category":"清洁护理","unit":"瓶","qty":0.3,"full":2,"low":0.5},
+    {"id":"7","name":"化妆棉","category":"清洁护理","unit":"盒","qty":1,"full":4,"low":1},
+    {"id":"8","name":"爽肤水","category":"护肤保养","unit":"瓶","qty":0.8,"full":2,"low":0.4},
+    {"id":"9","name":"精华液","category":"护肤保养","unit":"瓶","qty":1.2,"full":2,"low":0.4},
+    {"id":"10","name":"面霜","category":"护肤保养","unit":"瓶","qty":0.5,"full":2,"low":0.4},
+    {"id":"11","name":"防晒霜","category":"护肤保养","unit":"支","qty":0.35,"full":3,"low":0.5},
+    {"id":"12","name":"粉底液","category":"彩妆用品","unit":"瓶","qty":0.7,"full":2,"low":0.35},
+    {"id":"13","name":"口红","category":"彩妆用品","unit":"支","qty":3,"full":5,"low":1},
+    {"id":"14","name":"眉笔","category":"彩妆用品","unit":"支","qty":1,"full":3,"low":1},
+    {"id":"15","name":"睫毛膏","category":"彩妆用品","unit":"支","qty":1,"full":2,"low":0.5},
+    {"id":"16","name":"定妆粉","category":"彩妆用品","unit":"盒","qty":0.6,"full":2,"low":0.3},
+    {"id":"17","name":"香水","category":"香氛用品","unit":"瓶","qty":0.8,"full":2,"low":0.3},
+    {"id":"18","name":"红笔","category":"教学办公","unit":"支","qty":6,"full":10,"low":3},
+    {"id":"19","name":"充电宝","category":"随身装备","unit":"个","qty":1,"full":1,"low":0}
+  ]
+}
